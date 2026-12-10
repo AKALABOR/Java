@@ -25,7 +25,7 @@ class TransferLimitsTest {
     @BeforeEach
     void setUp() {
         Clock clock = Clock.fixed(NOW, KYIV);
-        limits = Vendor.build(Integer.getInteger("build", 1), clock);
+        limits = Vendor.build(Integer.getInteger("build", 2), clock);
     }
 
     @Test
@@ -79,5 +79,12 @@ class TransferLimitsTest {
     void rejectsNullHistory() {
         assertThrows(IllegalArgumentException.class,
                 () -> limits.allowed(1000.0, null));
+    }
+
+    @Test
+    void countsTransferAtKyivMidnightAsToday() {
+        Instant kyivMidnight = ZonedDateTime.of(2026, 11, 15, 0, 0, 0, 0, KYIV).toInstant();
+        List<Transfer> history = Collections.singletonList(new Transfer(kyivMidnight, 40_000.0));
+        assertFalse(limits.allowed(10_000.01, history));
     }
 }

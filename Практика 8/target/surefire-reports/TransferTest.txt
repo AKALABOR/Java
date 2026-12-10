@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: TransferTest
 -------------------------------------------------------------------------------
-Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.918 s -- in TransferTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.212 s -- in TransferTest
