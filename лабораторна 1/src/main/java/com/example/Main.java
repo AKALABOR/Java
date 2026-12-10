@@ -20,7 +20,7 @@ public class Main {
             }
             double value = scanner.nextDouble();
             if (value == 0) {
-                System.out.println("-> Вихід. Дякуємо за використання!");
+                System.out.println("-> Вихід.");
                 break;
             }
 

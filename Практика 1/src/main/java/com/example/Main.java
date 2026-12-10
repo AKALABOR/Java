@@ -9,6 +9,6 @@ public class Main {
         System.out.println("OS: " + System.getProperty("os.name")
                 + " (" + System.getProperty("os.arch") + ")");
         System.out.println("Reversed (Commons Lang): " + StringUtils.reverse("Java"));
-        System.out.println("Привіт зі збірки!");
+        System.out.println("Тест");
     }
 }
