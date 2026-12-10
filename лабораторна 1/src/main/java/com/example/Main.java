@@ -9,18 +9,18 @@ public class Main {
         System.setOut(new PrintStream(System.out, true, StandardCharsets.UTF_8));
         Scanner scanner = new Scanner(System.in, StandardCharsets.UTF_8);
 
-        System.out.println("=== Конвертер об'єму (ml, l, m3, gal) ===");
+        System.out.println("Конвертер об'єму (ml, l, m3, gal)");
 
         while (true) {
             System.out.print("Значення (0 для виходу): ");
             if (!scanner.hasNextDouble()) {
                 String bad = scanner.next();
-                System.out.println("-> Помилка: \"" + bad + "\" не є числом. Спробуйте ще раз.");
+                System.out.println("Помилка: \"" + bad + "\" не є числом. Спробуйте ще раз.");
                 continue;
             }
             double value = scanner.nextDouble();
             if (value == 0) {
-                System.out.println("-> Вихід.");
+                System.out.println("Вихід.");
                 break;
             }
 
@@ -31,17 +31,17 @@ public class Main {
 
             double inLiters = toLiters(value, from);
             if (inLiters < 0) {
-                System.out.println("-> Помилка: невідома одиниця \"" + from + "\".");
+                System.out.println("Помилка: невідома одиниця \"" + from + "\".");
                 continue;
             }
 
             double result = fromLiters(inLiters, to);
             if (result < 0) {
-                System.out.println("-> Помилка: невідома одиниця \"" + to + "\".");
+                System.out.println("Помилка: невідома одиниця \"" + to + "\".");
                 continue;
             }
 
-            System.out.printf("-> %.4f %s = %.4f %s%n", value, from, result, to);
+            System.out.printf("%.4f %s = %.4f %s%n", value, from, result, to);
         }
     }
 

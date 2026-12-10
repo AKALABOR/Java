@@ -29,7 +29,7 @@ public class Main {
     }
 
     private static void experiment1() {
-        System.out.println("=== Дослід 1: Узагальнення ===");
+        System.out.println("Дослід 1: Узагальнення");
         Box<Transaction> box = new Box<>();
         box.put(new Transaction("TX-1", 250.0, LocalDate.of(2026, 11, 1)));
         System.out.println("Box<Transaction>: " + box.get().getId());
@@ -51,7 +51,7 @@ public class Main {
     }
 
     private static void experiment2() {
-        System.out.println("=== Дослід 2: Колекції (100 000 елементів) ===");
+        System.out.println("Дослід 2: Колекції (100 000 елементів)");
         int count = 100_000;
         LocalDate baseDate = LocalDate.of(2026, 11, 1);
 
@@ -129,7 +129,7 @@ public class Main {
     }
 
     private static void experiment3() {
-        System.out.println("=== Дослід 3: equals, hashCode та HashSet ===");
+        System.out.println("Дослід 3: equals, hashCode та HashSet");
         LocalDate d = LocalDate.of(2026, 11, 1);
 
         Set<TransactionNoEquals> set1 = new HashSet<>();

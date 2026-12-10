@@ -12,7 +12,7 @@ public class Experiment2Collections {
     private static final int RUNS = 3;
 
     public static void run() {
-        System.out.println("=== Дослід 2: Продуктивність колекцій та видалення під час обходу ===");
+        System.out.println("Дослід 2: Продуктивність колекцій та видалення під час обходу");
 
         LocalDate baseDate = LocalDate.of(2026, 1, 1);
         List<BankTransaction> seed = new ArrayList<>(INITIAL_SIZE);

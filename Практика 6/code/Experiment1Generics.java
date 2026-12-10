@@ -11,10 +11,7 @@ public class Experiment1Generics {
         return items.get(0);
     }
 
-    // Початковий варіант (не приймає List<Integer>):
-    // public static double sumNumbers(List<Number> numbers) { ... }
 
-    // Виправлений варіант із верхньою межею wildcard:
     public static double sumNumbers(List<? extends Number> numbers) {
         double sum = 0.0;
         for (Number n : numbers) {
@@ -24,7 +21,7 @@ public class Experiment1Generics {
     }
 
     public static void run() {
-        System.out.println("=== Дослід 1: Generics, Object та Wildcards ===");
+        System.out.println("Дослід 1: Generics, Object та Wildcards");
 
         GenericBox<BankTransaction> box = new GenericBox<>();
         BankTransaction tx = new BankTransaction("TX-001", 2450.50, LocalDate.of(2026, 11, 10));
@@ -32,8 +29,6 @@ public class Experiment1Generics {
         BankTransaction retrieved = box.get();
         System.out.println("З GenericBox отримано: " + retrieved);
 
-        // Помилка компіляції:
-        // box.put("TX-002");
 
         List<BankTransaction> txList = Arrays.asList(
                 tx,

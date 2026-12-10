@@ -11,7 +11,7 @@ public class Main {
         System.out.println("\nPublication b = new Book(\"Щось 2\");");
         Publication b = new Book("Щось 2");
         
-        System.out.println("b.label -> \"" + b.label + "\"");
-        System.out.println("b.describe() -> \"" + b.describe() + "\"");
+        System.out.println("b.label: \"" + b.label + "\"");
+        System.out.println("b.describe(): \"" + b.describe() + "\"");
     }
 }

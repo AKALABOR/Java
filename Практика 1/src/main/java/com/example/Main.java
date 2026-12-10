@@ -8,7 +8,7 @@ public class Main {
                 + " (" + System.getProperty("java.vendor") + ")");
         System.out.println("OS: " + System.getProperty("os.name")
                 + " (" + System.getProperty("os.arch") + ")");
-        System.out.println("Reversed (Commons Lang): " + StringUtils.reverse("Java"));
+        System.out.println("Revers: " + StringUtils.reverse("Java"));
         System.out.println("Тест");
     }
 }

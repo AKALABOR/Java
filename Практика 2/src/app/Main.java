@@ -9,10 +9,7 @@ public class Main {
         
         Sensor s = new Sensor();
         System.out.println("\nПеревірка доступу з Main:");
-        // System.out.println(s.identifier); // Помилка: private
-        // System.out.println(s.value);      // Помилка: package-private (за замовчуванням)
-        // System.out.println(s.unit);       // Помилка: protected
-        System.out.println("Активний (public): " + s.isActive);
+        System.out.println("Активний: " + s.isActive);
 
         System.out.println("\nПеревірка конструкторів:");
         Sensor s1 = new Sensor();
@@ -25,16 +22,11 @@ public class Main {
 
         s1.setIdentifierWithoutThis("NEW-ID-99");
         System.out.println("Після setIdentifierWithoutThis (s1): " + s1.getIdentifier());
-
         System.out.println("\nПеревірка static:");
         System.out.println("Кількість (через об'єкт s1) = " + Sensor.sensorCount);
         Sensor.printSensorCount();
-        
         System.out.println("\nПеревірка final:");
         System.out.println("Серійний номер s1: " + s1.serialNumber);
-        // s1.serialNumber = 10; // Помилка: неможливо змінити final змінну
-        
         final int x = 42;
-        // x = 50; // Помилка
     }
 }

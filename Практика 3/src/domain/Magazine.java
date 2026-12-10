@@ -5,7 +5,7 @@ public class Magazine extends Publication {
 
     public Magazine(String title) {
         super(title);
-        System.out.println("-> [Magazine] конструктор");
+        System.out.println("[Magazine] конструктор");
     }
 
     @Override

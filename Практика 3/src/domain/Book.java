@@ -5,7 +5,7 @@ public class Book extends Publication {
 
     public Book(String title) {
         super(title);
-        System.out.println("-> [Book] конструктор");
+        System.out.println("[Book] конструктор");
     }
 
     @Override

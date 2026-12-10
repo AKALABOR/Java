@@ -5,9 +5,8 @@ public class ModelTester {
         Sensor sensor = new Sensor();
         System.out.println("Перевірка доступу з ModelTester:");
         
-        // System.out.println(sensor.identifier); // Помилка: has private access
-        System.out.println("Значення (default): " + sensor.value);
-        System.out.println("Одиниця виміру (protected): " + sensor.unit);
-        System.out.println("Активний (public): " + sensor.isActive);
+        System.out.println("Значення: " + sensor.value);
+        System.out.println("Одиниця виміру: " + sensor.unit);
+        System.out.println("Активний: " + sensor.isActive);
     }
 }

@@ -28,7 +28,7 @@ public class Main {
     }
 
     private static void experiment1(List<Transaction> source) {
-        System.out.println("=== Дослід 1: Сортування ===");
+        System.out.println("Дослід 1: Сортування");
 
         List<Transaction> list1 = new ArrayList<>(source);
         list1.sort(new Comparator<Transaction>() {
@@ -59,7 +59,7 @@ public class Main {
     }
 
     private static void experiment2(List<Transaction> list) {
-        System.out.println("=== Дослід 2: Stream API та лінивість ===");
+        System.out.println("Дослід 2: Stream API та лінивість");
         double loopSum = sumOver5000Loop(list);
         double streamSum = list.stream()
                 .filter(t -> t.getAmount() > 5000.0)
@@ -83,7 +83,7 @@ public class Main {
     }
 
     private static void experiment3(List<Transaction> list) {
-        System.out.println("=== Дослід 3: Optional ===");
+        System.out.println("Дослід 3: Optional");
         Optional<Transaction> missing = list.stream()
                 .filter(t -> t.getAmount() > 10_000_000.0)
                 .findFirst();

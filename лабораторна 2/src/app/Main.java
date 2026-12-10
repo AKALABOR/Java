@@ -26,18 +26,18 @@ public class Main {
             List<Book> books = catalog.getBooks();
             books.add(new Book("Hacked Book", "Hacker", 2025, 0));
         } catch (UnsupportedOperationException e) {
-            System.out.println("спроба змінити перелік книг ззовні -> на каталог не впливає, Всього позицій: " + catalog.getTotalPositions());
+            System.out.println("спроба змінити перелік книг ззовні: на каталог не впливає, Всього позицій: " + catalog.getTotalPositions());
         }
         
         boolean added = catalog.addBook(null);
         if (!added) {
-            System.out.println("спроба додати порожню книгу (null) -> відхилено");
+            System.out.println("спроба додати порожню книгу (null): відхилено");
         }
         
         try {
             b1.setPrice(-100);
         } catch (IllegalArgumentException e) {
-            System.out.println("спроба встановити від'ємну ціну -100 -> відхилено");
+            System.out.println("спроба встановити від'ємну ціну -100: відхилено");
         }
     }
 }

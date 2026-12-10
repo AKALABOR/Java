@@ -5,7 +5,7 @@ public class Publication {
     protected String title;
 
     public Publication(String title) {
-        System.out.println("-> [Publication] конструктор");
+        System.out.println("[Publication] конструктор");
         this.title = title;
     }
 
